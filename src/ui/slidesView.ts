@@ -358,7 +358,7 @@ function buildSlidesList(report: WrappedReport): SlideDefinition[] {
                 }
               </span>
             </div>
-            <div class="chart-canvas-wrap" style="height:185px;">
+            <div class="chart-canvas-wrap is-compact">
               <canvas id="chart-monthly"></canvas>
             </div>
           </div>
